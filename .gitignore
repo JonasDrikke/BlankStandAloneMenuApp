@@ -1,0 +1,131 @@
+# Specifies intentionally untracked files to ignore when using Git
+# http://git-scm.com/docs/gitignore
+
+*~
+*.sw[mnpcod]
+.tmp
+*.tmp
+*.tmp.*
+UserInterfaceState.xcuserstate
+$RECYCLE.BIN/
+
+*.log
+log.txt
+
+
+/.sourcemaps
+/.versions
+/coverage
+
+# Ionic
+/.ionic
+/www
+/platforms
+/plugins
+
+# Compiled output
+/dist
+/tmp
+/out-tsc
+/bazel-out
+
+# Node
+/node_modules
+npm-debug.log
+yarn-error.log
+
+# IDEs and editors
+.idea/
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.history/*
+
+
+# Miscellaneous
+/.angular
+/.angular/cache
+.sass-cache/
+/.nx
+/.nx/cache
+/connect.lock
+/coverage
+/libpeerconnection.log
+testem.log
+/typings
+
+# System files
+.DS_Store
+Thumbs.db
+
+# --- Dependencias ---
+node_modules/
+.pnp/
+.pnp.js
+
+# --- Salidas de compilación (Angular/Ionic) ---
+dist/
+www/
+.angular/
+.sourcemaps/
+.pnpm-debug.log
+thumbs.db
+.DS_Store
+
+# --- Capacitor ---
+# Nota: Generalmente se suben las carpetas /android y /ios, 
+# pero NO sus contenidos de compilación o archivos locales.
+/android/build/
+/android/app/build/
+/android/bin/
+/android/gen/
+/android/.gradle/
+/android/local.properties
+/ios/DerivedData/
+/ios/Pods/
+/ios/Podfile.lock
+/ios/App/public/
+/ios/App/build/
+
+# --- Variables de Entorno (Seguridad) ---
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# --- IDEs y Editores ---
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# --- Logs y temporales ---
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs
+*.log
+.pnpm-debug.log*
+
+# --- Pruebas (E2E y Unit) ---
+/cypress/videos/
+/cypress/screenshots/
+.nyc_output
+/coverage/
